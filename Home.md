@@ -1,16 +1,27 @@
-Welcome to the Medical-Segmentation3d-Toolkit wiki!
-## Train 
+# DICE
 
-Train a model using mask crop. crop size 128x32x128
+## Training1
 
-1. make sure train crop size is correct
-2. save train result
-3. test train dice 
+![training image](https://github.com/zhouyuegithub/pictures-seg-baseline/blob/master/training-image.png)
 
-## Test 
+| epoch  | Training  | Testing  |
+--- | --- | ---
+| 100  |  0.6671  |  0.6398  |  
+| 300  |  0.7790  |  0.6368  |
+| 600  |  0.8664  |  0.5715  |
+| 800  |  0.8744  |  0.6539  |
+| 1000 |  0.8802  |  0.6207  |
+| 1300 |  0.8891  |  0.6268  |
 
-Test a trained model. get ROI first 
+## Training2
 
-1. make crop is correct
-2. save result 
-3. avoid overfit
+![training image](https://github.com/zhouyuegithub/pictures-seg-baseline/blob/master/training-image3.png)
+
+| epoch  | Training  | Testing  |
+--- | --- | ---
+| 100  |  0.8023  |  0.6700  |  
+| 200  |  0.8575  |  0.6895  |
+| 300  |  0.8775  |  0.6853  |
+
+
+ 
