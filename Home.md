@@ -13,6 +13,8 @@
 | 1000 |  0.8802  |  0.6207  |
 | 1300 |  0.8891  |  0.6268  |
 
+
+
 ## Training2
 
 ![training image](https://github.com/zhouyuegithub/pictures-seg-baseline/blob/master/training-image3.png)
