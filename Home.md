@@ -62,7 +62,7 @@
  | fold  | Training  | Testing  |
 --- | --- | ---
 | 1  |  0.9607  |  0.7965  |  
-| 2  |  0.9607  |  0.6825  | 
+| 2  |  0.9555  |  0.6825  | 
 
  | fold  | Training m |Training b |Testing  m|Testing b|
 --- | --- | --- | --- | --- |
