@@ -88,6 +88,12 @@
 |Cross Entropy Loss + Segmentation | 0.7696 | 0.7773 | 0.7305 | | |
 |Segmentation | 0.7300 | 0.7579 | 0.6841 | | |
 
+ | fold1/epoch1200  | Recall malignant |Recall benign |Precision  malignant |Precision benign| Dice |Dice malignant |Dice benign|
+--- | --- | --- | --- | --- | --- | --- | --- |
+| Cross Entropy Loss  | 0.7391 | 0.3571  |  0.6536  |  0.4541  |  0.5946 | | | |
+| Cross Entropy Loss + Segmentation | 0.8695| 0.2143 |0.6450   | 0.4992  |  0.6216 | 0.7696 | 0.7773 | 0.7305 |
+|Segmentation | | | | | 0.7300 | 0.7579 | 0.6841 | 
+
 | focal loss unifrom big map |  0.9565 | 0.0714  |  0.6283  |  0.4975  | 0.6216  |
 | focal loss  big map(1000)| 0.9565| 0.2857 | 0.6873  | 0.7984  | 0.7027  |
 | Cross Entropy uniform big map  | 0.9565 | 0.0714  |  0.6283  |  0.4975  | 0.6216  |
