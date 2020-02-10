@@ -85,4 +85,4 @@
 | Cross Entropy uniform big map  | 0.9565 | 0.0714  |  0.6283  |  0.4975  | 0.6216  |
 | Cross Entropy big map| |  |   |   |   |
 | Cross Entropy uniform small map  | |  |   |   |   |
-| Cross Entropy small map  | 0.7391 | 0.3571  |  0.6536  |  0.4541  |  0.9546 |
+| Cross Entropy small map  | 0.7391 | 0.3571  |  0.6536  |  0.4541  |  0.5946 |
