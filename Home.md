@@ -81,7 +81,7 @@
  | fold1/epoch1200  | Recall m |Recall b |Precision  m|Precision b| ACC |
 --- | --- | --- | --- | --- | --- |
 | focal loss unifrom big map |  0.9565 | 0.0714  |  0.6283  |  0.4975  | 0.6216  |
-| focal loss  big map| 0.5217| 0.5714 | 0.6662  | 0.4298  | 0.5405  |
+| focal loss  big map(900)| 0.5217| 0.5714 | 0.6662  | 0.4298  | 0.5405  |
 | Cross Entropy uniform big map  | 0.9565 | 0.0714  |  0.6283  |  0.4975  | 0.6216  |
 | Cross Entropy big map| |  |   |   |   |
 | Cross Entropy uniform small map  | |  |   |   |   |
