@@ -80,9 +80,9 @@
 ## classification reuslt
  | fold1/epoch1200  | Recall m |Recall b |Precision  m|Precision b| ACC |
 --- | --- | --- | --- | --- | --- |
-| focal loss unifrom  |  0.9657| 0.9566  |  0.8050  |  0.7824  |   |
-| focal loss  |  0.9512| 0.9645  |  0.8475  |  0.8048  |   |
-| Cross Entropy uniform big map  | 0.9497 | 0.9640  |  0.7646  |  0.7040  |   |
-| Cross Entropy  big map|0.9487  |0.9635   |  0.6798  |  0.7260  |   |
-| Cross Entropy uniform small map  | 0.9461 | 0.9606  |  0.7625  |  0.7861  |   |
-| Cross Entropy small map  | 0.9461 | 0.9606  |  0.7625  |  0.7861  |   |
+| focal loss unifrom big map |  0.9565 | 0.0714  |  0.6283  |  0.4975  | 0.6216  |
+| focal loss  | |  |   |   |   |
+| Cross Entropy uniform big map  | 0.9565 | 0.0714  |  0.6283  |  0.4975  | 0.6216  |
+| Cross Entropy big map| |  |   |   |   |
+| Cross Entropy uniform small map  | |  |   |   |   |
+| Cross Entropy small map  | 0.7391 | 0.3571  |  0.6536  |  0.4541  |  0.9546 |
