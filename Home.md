@@ -78,7 +78,9 @@
 | 5  | 0.9461 | 0.9606  |  0.7625  |  0.7861  |
 
 ## classification reuslt
+
 > m:b = 23:14
+
  | fold1/epoch1200  | Recall malignant |Recall benign |Precision  malignant |Precision benign| ACC |
 --- | --- | --- | --- | --- | --- |
 | Focal Loss+Data Augmentation+big map |  0.9565 | 0.0714  |  0.6283  |  0.4975  | 0.6216  |
