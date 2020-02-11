@@ -78,6 +78,7 @@
 | 5  | 0.9461 | 0.9606  |  0.7625  |  0.7861  |
 
 ## classification reuslt
+> m:b = 23:14
  | fold1/epoch1200  | Recall malignant |Recall benign |Precision  malignant |Precision benign| ACC |
 --- | --- | --- | --- | --- | --- |
 | Focal Loss+Data Augmentation+big map |  0.9565 | 0.0714  |  0.6283  |  0.4975  | 0.6216  |
@@ -85,7 +86,7 @@
 | Cross Entropy Loss + Data Augmentation+big map  | 0.9565 | 0.0714  |  0.6283  |  0.4975  | 0.6216  |
 | Cross Entropy Loss+small map  | 0.7391 | 0.3571  |  0.6536  |  0.4541  |  0.5946 |
 | Cross Entropy Loss+big map| |  |   |   |   |
-| Cross Entropy Loss+Data augmentation +small map  | |  |   |   |   |
+| Cross Entropy Loss+Data augmentation +small map (800 failed) | |  |   |   |   |
 
  | fold1/epoch1200  | Recall malignant |Recall benign |Precision  malignant |Precision benign| Dice |Dice malignant |Dice benign|
 --- | --- | --- | --- | --- | --- | --- | --- |
